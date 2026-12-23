@@ -1,0 +1,3 @@
+sources:
+  - apps/*
+scopePaths: true

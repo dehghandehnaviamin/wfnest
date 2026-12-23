@@ -1,0 +1,12 @@
+name: wfnest check
+description: Fails when the generated files in .github/workflows do not match the workflows next to your services.
+branding:
+  icon: git-merge
+  color: blue
+inputs:
+  root:
+    description: Repository root. Defaults to the workspace.
+    required: false
+runs:
+  using: node24
+  main: dist/index.mjs

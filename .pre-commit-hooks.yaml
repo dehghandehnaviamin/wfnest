@@ -1,0 +1,8 @@
+- id: wfnest
+  name: wfnest build
+  description: Rebuild .github/workflows from the workflows next to your services.
+  entry: wfnest build
+  language: node
+  pass_filenames: false
+  # pre-commit does not report deleted files, and a deleted source must also be handled.
+  always_run: true

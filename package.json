@@ -1,0 +1,44 @@
+{
+  "name": "wfnest",
+  "version": "0.9.0",
+  "description": "Keep each GitHub Actions workflow next to the service it belongs to, and generate the flat files GitHub needs.",
+  "keywords": [
+    "github-actions",
+    "monorepo",
+    "workflows",
+    "ci",
+    "cli",
+    "nested-workflows"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "wfnest": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dehghandehnaviamin/wfnest.git"
+  },
+  "homepage": "https://github.com/dehghandehnaviamin/wfnest#readme",
+  "bugs": "https://github.com/dehghandehnaviamin/wfnest/issues",
+  "scripts": {
+    "build": "node scripts/bundle.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2",
+    "vitest": "^3.2.7",
+    "yaml": "^2.9.1"
+  }
+}

@@ -1,0 +1,13 @@
+name: Test
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "testing api"
+  lint:
+    uses: ./.github/workflows/lint.yml # the one next to this file
