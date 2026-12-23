@@ -9,4 +9,4 @@ inputs:
     required: false
 runs:
   using: node24
-  main: dist/index.mjs
+  main: ../dist/action.js

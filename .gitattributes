@@ -1,2 +1,2 @@
 * text=auto eol=lf
-action/dist/** linguist-generated=true -diff
+dist/** linguist-generated=true -diff

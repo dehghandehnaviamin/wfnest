@@ -36,5 +36,6 @@ jobs:
         with:
           node-version: 24
       - run: npm ci
-      - name: The committed action bundle is up to date
-        run: git diff --exit-code action/dist
+      - run: npm run build
+      - name: The committed bundles are up to date
+        run: git diff --exit-code dist

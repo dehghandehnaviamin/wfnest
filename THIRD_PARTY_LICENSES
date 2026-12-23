@@ -1,4 +1,4 @@
-dist/cli.js and action/dist/index.mjs include the yaml package (https://github.com/eemeli/yaml):
+dist/cli.js and dist/action.js include the yaml package (https://github.com/eemeli/yaml):
 
 Copyright Eemeli Aro <eemeli@gmail.com>
 

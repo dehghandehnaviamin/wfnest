@@ -18,4 +18,4 @@ const shared = {
 
 await build({ ...shared, target: 'node20', entryPoints: ['src/main.ts'], outfile: 'dist/cli.js',
   banner: { js: `#!/usr/bin/env node\n${shared.banner.js}` } });
-await build({ ...shared, target: 'node24', entryPoints: ['action/main.ts'], outfile: 'action/dist/index.mjs' });
+await build({ ...shared, target: 'node24', entryPoints: ['action/main.ts'], outfile: 'dist/action.js' });
