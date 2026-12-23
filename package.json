@@ -16,7 +16,8 @@
     "wfnest": "dist/cli.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "THIRD_PARTY_LICENSES"
   ],
   "engines": {
     "node": ">=20"
@@ -38,7 +39,7 @@
     "@types/node": "^22.20.8",
     "esbuild": "^0.28.2",
     "typescript": "^7.1.2",
-    "vitest": "^3.2.7",
+    "vitest": "^4.1.12",
     "yaml": "^2.9.1"
   }
 }
