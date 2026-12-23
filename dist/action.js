@@ -8226,7 +8226,7 @@ function run(argv, io) {
     return 2;
   }
   const { values, positionals } = parsed;
-  if (values.version) return io.out("0.9.1-rc.0"), 0;
+  if (values.version) return io.out("0.9.1"), 0;
   const [command, ...extra] = positionals;
   if (values.help || !command) return io.out(HELP), values.help ? 0 : 2;
   const allowed = Object.hasOwn(ALLOWED, command) ? ALLOWED[command] : void 0;

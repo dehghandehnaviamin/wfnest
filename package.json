@@ -1,6 +1,6 @@
 {
   "name": "wfnest",
-  "version": "0.9.1-rc.0",
+  "version": "0.9.1",
   "description": "Keep each GitHub Actions workflow next to the service it belongs to, and generate the flat files GitHub needs.",
   "keywords": [
     "github-actions",

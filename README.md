@@ -108,7 +108,7 @@ In CI:
 
 ```yaml
 - uses: actions/checkout@v7
-- uses: dehghandehnaviamin/wfnest/action@v0.9.0
+- uses: dehghandehnaviamin/wfnest/action@v0.9.1
 ```
 
 With [pre-commit](https://pre-commit.com):
@@ -116,7 +116,7 @@ With [pre-commit](https://pre-commit.com):
 ```yaml
 repos:
   - repo: https://github.com/dehghandehnaviamin/wfnest
-    rev: v0.9.0
+    rev: v0.9.1
     hooks:
       - id: wfnest
 ```
