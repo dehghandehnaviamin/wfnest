@@ -12,6 +12,8 @@ apps/web/.github/workflows/test.yml     and this
 .github/workflows/web--test.yml
 ```
 
+![Terminal recording: wfnest migrate moves five workflows next to their services, and wfnest list shows them by service](https://raw.githubusercontent.com/dehghandehnaviamin/wfnest/main/docs/demo.gif)
+
 See it running in [wfnest-example](https://github.com/dehghandehnaviamin/wfnest-example).
 
 ## Start
