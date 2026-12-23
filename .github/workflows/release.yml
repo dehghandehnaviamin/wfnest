@@ -19,4 +19,9 @@ jobs:
       - run: npm ci
       - name: The tag matches package.json
         run: test "$GITHUB_REF_NAME" = "v$(node -p 'require("./package.json").version')"
-      - run: npm publish
+      - name: Publish, with pre-releases such as 1.0.0-rc.0 under the "next" tag
+        run: |
+          case "$GITHUB_REF_NAME" in
+            *-*) npm publish --tag next ;;
+            *) npm publish ;;
+          esac
