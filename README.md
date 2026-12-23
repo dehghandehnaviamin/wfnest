@@ -12,6 +12,8 @@ apps/web/.github/workflows/test.yml     and this
 .github/workflows/web--test.yml
 ```
 
+See it running in [wfnest-example](https://github.com/dehghandehnaviamin/wfnest-example).
+
 ## Start
 
 ```bash
